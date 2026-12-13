@@ -1,0 +1,2 @@
+# Exclude the managed C# (WinForms UI) sources from the language statistics.
+*.cs  -linguist-detectable
