@@ -1,2 +1,4 @@
 # Exclude the managed C# (WinForms UI) sources from the language statistics.
-*.cs  -linguist-detectable
+*.cs linguist-detectable=false linguist-vendored=true
+*.csx linguist-detectable=false linguist-vendored=true
+*.csproj linguist-detectable=false linguist-vendored=true
