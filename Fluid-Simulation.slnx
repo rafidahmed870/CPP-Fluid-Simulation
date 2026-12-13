@@ -1,0 +1,10 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="FluidSimulationDX/FluidSimulationDX.vcxproj" Id="f400fb02-fa30-4fc3-83f6-0cbd3102daa5" />
+  <Project Path="FluidSimulationGL/FluidSimulationGL.vcxproj" Id="0a4ea7e9-dbec-48b9-9714-41fdf2e2c876" />
+  <Project Path="NativeView/NativeView.csproj" Id="e36d7abb-4454-49e2-9004-78de8f25c527" />
+</Solution>
